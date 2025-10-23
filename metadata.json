@@ -1,0 +1,7 @@
+{
+  "name": "All-in-One Mantra Jap App",
+  "description": "A digital mala and mantra counting app supporting multiple religions and languages. Features customizable malas with editable mantras, adjustable auto-chant speed, daily routine tracking, voice guidance, hands-free voice counting, and progress statistics for a modern, spiritual, and personalized chanting experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
